@@ -1,0 +1,147 @@
+/* General Resets */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 1. Header with Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #4fc419;
+    color: #0fd683;
+    position: sticky;
+    z-index: 1000;
+    align-self: hover;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 2. Hero Section */
+.hero {
+    background: linear-gradient(#0a708f80, #099ec380), 
+                url('kids.avif');
+    background-size: cover;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(24, 201, 92);
+    text-align: center;
+}
+
+/* 3. About Section (Box Model) */
+.about {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #0ebce7;
+}
+
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 2px solid hsl(115, 93%, 84%);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.mission-vision {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.box {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #12d13b;
+}
+
+/* 4. Academics (Flexbox Cards) */
+.academics {
+    background-color: #1ab64e;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #0ee7a6;
+    padding: 20px;
+    border: 1px solid #12af9a;
+    border-radius: 8px;
+    flex: 1;
+    max-width: 300px;
+}
+
+/* 5. Gallery (Flexbox/Grid) */
+.gallery {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid #0ac504;
+}
+
+/* 6. Contact Section */
+.contact {
+    padding: 60px 20px;
+    background-color: #34495e;
+    color: #47eb26;
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.contact-form input, .contact-form textarea {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* 7. Footer */
+.footer {
+    padding: 30px;
+    background: #3a3e42;
+    color: #15cf91;
+    text-align: center;
+}
